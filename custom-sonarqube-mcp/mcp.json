@@ -1,0 +1,25 @@
+{
+  // ─── VS Code MCP Server Configuration (v2 — keychain edition) ────────────
+  // Place at: <workspace>/.vscode/mcp.json
+  //
+  // NO TOKEN NEEDED HERE — credentials are stored in the OS keychain.
+  //
+  // One-time setup:
+  //   Option A: Run the setup CLI:
+  //     cd /path/to/custom-sonarqube-mcp && npm run setup
+  //
+  //   Option B: Ask the agent:
+  //     "Set up SonarQube credentials" — it will call setup_credentials tool
+  // ─────────────────────────────────────────────────────────────────────────
+  "servers": {
+    "sonarqube": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        // ⚠️  UPDATE THIS PATH to where you built the project
+        "/absolute/path/to/custom-sonarqube-mcp/build/index.js"
+      ]
+      // No "env" block needed — credentials come from OS keychain
+    }
+  }
+}

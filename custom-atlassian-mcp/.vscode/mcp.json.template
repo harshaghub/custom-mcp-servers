@@ -1,0 +1,18 @@
+{
+  // ─── VS Code MCP Server Configuration ──────────────────────────────────────
+  // Place this file at: <your-workspace>/.vscode/mcp.json
+  //
+  // NO CREDENTIALS NEEDED HERE — they are stored securely in your OS keychain.
+  // Run `npm run setup` once to save your credentials.
+  // ───────────────────────────────────────────────────────────────────────────
+  "servers": {
+    "custom-atlassian-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        // ⚠️  UPDATE THIS PATH to where you cloned and built the project
+        "/ABSOLUTE/PATH/TO/custom-atlassian-mcp/build/index.js"
+      ]
+    }
+  }
+}

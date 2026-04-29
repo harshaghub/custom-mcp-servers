@@ -1,0 +1,27 @@
+{
+  "name": "custom-atlassian-mcp",
+  "version": "1.0.0",
+  "description": "Atlassian (Jira + Confluence) MCP Server with OS keychain credential storage",
+  "type": "module",
+  "bin": {
+    "custom-atlassian-mcp": "./build/index.js",
+    "custom-atlassian-mcp-setup": "./build/setup.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js build/setup.js",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "setup": "node build/setup.js",
+    "inspect": "npx @modelcontextprotocol/inspector node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.7.0"
+  },
+  "files": ["build"],
+  "engines": { "node": ">=18.0.0" }
+}

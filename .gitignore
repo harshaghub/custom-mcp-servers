@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+
+# OS keychain fallback file (contains encrypted credentials — never commit)
+~/.custom-atlassian-mcp-credentials
+.custom-atlassian-mcp-credentials
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/settings.json
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*

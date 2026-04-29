@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "sonarqube": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/hpujar/MISTSYS/agentic/custom-sonarqube-mcp/build/index.js"]
+    }
+  }
+}
